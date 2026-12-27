@@ -29,7 +29,7 @@ if(isHost)peer.on("connection",c=>{conns.push(c);c.on("open",()=>c.send(store));
 close(){if(up)up.removeAllListeners("close");if(peer)peer.destroy();peer=up=null;conns=[];subs=[]},
 doc:path=>({get:async()=>snap(path),set:async val=>{store[path]=val;if(up){if(!up.open)throw 0;up.send({path,val});emit()}else host()},onSnapshot:cb=>sub(path,false,cb)}),
 collection:path=>({onSnapshot:cb=>sub(path,true,cb)})}})();
-const COL=["#ffa6d5","#222222","#a87c00","#2468c9","#d60000","#7b3fe4"],NM=["Heal","Ultra","Quick","Great","Poke","Master"];
+const COL=["#ffa6d5","#222222","#ffdd00","#1FB4FF","#FF0000","#7b3fe4"],NM=["Heal","Ultra","Quick","Great","Poke","Master"];
 const FAM=[["🐣","Pipit","Plumara","Aurorwing"],["🐛","Nibbin","Silkara","Mothraline"],["🦇","Duskit","Gloomra","Nyxwing"],["🐜","Cobblin","Shaleon","Obsidrak"],["🐭","Zapkin","Voltail","Stormaus"],["🐝","Buzzlet","Ampwasp","Thunderqueen"],["🐟","Finni","Rippleon","Tidalisk"],["🐸","Bubbo","Marshug","Delugoad"],["🦎","Cindet","Flarix","Pyrodon"],["🦊","Kitsu","Emberfox","Infernine"]];
 FAM.push(["","Petalin","Bloomara","Florissa"],["","Murkit","Umbrix","Voidmaw"],["","Glimby","Lumora","Solstag"],["","Driplet","Frostia","Glaciorn"],["","Scorchy","Magmole","Calderax"]);
 const EVO=[[2,1,4,1],[3,3,3,2],[2,2,4,2],[3,4,3,0],[2,3,4,3],[3,1,3,4],[2,4,4,4],[3,0,3,1],[2,0,4,0],[3,2,3,3],[3,4,4,1],[3,3,4,2],[3,0,4,3],[3,2,4,4],[3,1,4,0]];
