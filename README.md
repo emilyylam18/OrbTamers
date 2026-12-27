@@ -27,13 +27,11 @@ Collect colourful orbs, tame creatures, evolve them through their families, and 
 
 ## Run Locally
 
-This project is a single-page HTML game. Open `index.html` directly in a browser, or serve the folder with a local static server:
+Simply open `index.html` in a browser.
 
-```powershell
-python -m http.server 8000
-```
+## Deploy to Netlify
 
-Then visit `http://localhost:8000`.
+Drop the `index.html` file into Netlify.
 
 ## Repository Files
 
