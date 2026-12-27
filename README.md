@@ -1,6 +1,6 @@
 # OrbTamers
 
-**OrbTamers** is a vibe coded, browser-based multiplayer card game made to play with friends.
+**OrbTamers** is a vibe coded, browser-based multiplayer card game made to play with friends. :)
 
 ![OrbTamers gameplay screenshot](creatures-evolution-reference.png)
 
