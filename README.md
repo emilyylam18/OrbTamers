@@ -29,16 +29,8 @@ Collect colourful orbs, tame creatures, evolve them through their families, and 
 
 Simply open `index.html` in a browser.
 
-## Deploy to Netlify
-
-Drop the `index.html` file into Netlify.
-
 ## Repository Files
 
 - `index.html` — The complete game, UI, logic, and multiplayer implementation.
 - `creatures-evolution-reference.png` — Creature evolution and game screenshot reference.
 - `README.md` — Project documentation.
-
-## About
-
-OrbTamers was vibe coded as a fast, playful experiment in building a complete multiplayer card game in the browser. Grab some friends, share a room code, and start taming.
