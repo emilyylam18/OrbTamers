@@ -4,7 +4,7 @@
 
 ![OrbTamers gameplay screenshot](creatures-evolution-reference.png)
 
-Collect colourful orbs, tame creatures, evolve them through their families, and race to be the first player to reach the points target. The game supports 2–6 players in shared rooms: games with 2–4 players use an 18-point target, while games with 5–6 players use a 20-point target. Its engine-building style is inspired by classic strategy card games.
+Collect colourful orbs, tame creatures, evolve them through their families, and race to be the first player to reach the points target. The game supports 2–6 players in shared rooms: games with 2–4 players use an 18-point target, while games with 5–6 players use a 20-point target.
 
 ## How to Play
 
