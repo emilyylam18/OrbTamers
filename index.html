@@ -176,10 +176,10 @@ if(S&&S.ids.includes(pid)){const me=S.p[S.ids.indexOf(pid)],ids=new Set(S.over?[
 const h=code?view():"";if(h!=modalKey){modalKey=h;modal.style.display=h?"block":"none";const party=h.includes("Tamer Master");modal.innerHTML=h?(party?Array.from({length:70},()=>`<i class="conf" style="left:${Math.random()*100}%;background:${COL[Math.random()*6|0]};animation-duration:${2+Math.random()*3}s;animation-delay:-${Math.random()*4}s"></i>`).join(""):"")+`<div>${h}</div>`:""}}
 const draw1=render;render=()=>{draw1();ui()};
 /* light or dark choice */
-document.head.insertAdjacentHTML("beforeend",`<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Lora:wght@400;600;700&display=swap" rel="stylesheet"><style>
+document.head.insertAdjacentHTML("beforeend",`<style>
 :root[data-theme=light]{--bg:#f7f2e8;--fg:#343047;--card:#fffdf7;--line:#d9cfc0;color-scheme:light}:root[data-theme=dark]{--bg:#121a33;--fg:#f1e9d8;--card:#1d2747;--line:#8a7647;color-scheme:dark}
 :root[data-theme] body{color:var(--fg);background:var(--bg)}
-body,button,input,select,.tag{font-family:Lora,Georgia,serif!important}h1,h2,h3,.sub{font-family:"Cormorant Garamond",Georgia,serif}
+body,button,input,select,.tag{font-family:Fredoka,system-ui,sans-serif!important}
 :root[data-theme] .c{--fg:#342f3d;--card:#fffdf7;--line:#cfc4b2;color:var(--fg);border-radius:10px;border-width:1px}:root[data-theme=dark] .c{--card:#f4eedf;--line:#c6a45a;outline:1px solid #c6a45a88;outline-offset:2px}
 :root[data-theme] .c .art,:root[data-theme] .mini .art{background:none}
 .art>g:not(.wash){filter:url(#wc)}.art>.wash{filter:url(#bleed2)}.art [stroke="#2a2438"]{stroke-width:1.1;stroke-opacity:.7}.art g:not(.wash) :is(path,circle,rect,ellipse){fill-opacity:.85}
